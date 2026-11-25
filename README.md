@@ -686,6 +686,12 @@ Final Prediction
 
 # How Random Forest Works
 
+
+
+
+
+
+
 ## Step 1 → Bootstrap Sampling
 
 Random Forest creates multiple datasets from the original dataset.
