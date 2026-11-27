@@ -11,13 +11,6 @@ Instead of writing rules for every task, we provide data, and the machine learns
 In our daily life we know that , there are many problems that are difficult or time-consuming for humans to solve manually.
 
 Machine Learning helps by
-
-
-
-
-
-
-
 - Finding hidden patterns in data
 - Making predictions automatically
 - Handling huge amounts of data
